@@ -1,10 +1,10 @@
 # Welcome to the Craft UI Documentation
 
-## Getting Started 
+## Getting Started
 
 ### Installation
 
-```bash 
+```bash
 npx ...
 ```
 
