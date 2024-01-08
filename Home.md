@@ -2,6 +2,8 @@
 
 ## Getting Started
 
+- Learn more about the [Components](components) available in Craft UI
+
 ### Installation
 
 ```bash
@@ -17,6 +19,7 @@ Craft UI is a design system and collection of components for developing marketin
 > - [Tailwind Typography](https://tailwindcss.com/docs/typography-plugin)
 > - [shadcn/ui](https://ui.shadcn.com/)
 > - [Typescript](https://www.typescriptlang.org/docs/handbook/intro.html/)
+>
 ## Dependencies
 
 - [Tailwind](https://tailwindcss.com/)
