@@ -18,7 +18,7 @@ components
 
 ## Typography 
 
-The Typographic design of Craft UI comes from a modified version of [Tailwind Typography](https://tailwindcss.com/docs/typography-plugin) the styles are mostly applied through the Tailwind CSS on the `<Main />` component.  There is also a `<Article />` component that 
+The Typographic design of Craft UI comes from a modified version of [Tailwind Typography](https://tailwindcss.com/docs/typography-plugin) the styles are mostly applied through the Tailwind CSS on the `<Main />` component.  There is also a `<Article />` component that applies mostly the defualt Tailwind `prose` styles with a modified link design.
 
 ## Layout Components
 
