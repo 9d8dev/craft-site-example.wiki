@@ -9,7 +9,12 @@ components
 ├── craft
 │   ├── layout.tsx
 │   ├── section
+│   │   ├── footer.tsx
+│   │   ├── nav-menu.tsx
+│   │   └── nav.tsx
 │   └── theme
+│       ├── theme-provider.tsx
+│       └── theme-toggle.tsx
 └── ui
     ├── button.tsx
     ├── dropdown-menu.tsx
